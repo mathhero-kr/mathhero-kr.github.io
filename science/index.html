@@ -3781,10 +3781,10 @@ async function takePhoto(kind){snd('click');const el=$('#photo');el.innerHTML='�
  const png=await svgToPng(svgS,w,h);snd('coin');el.innerHTML=`<img src="${png}" style="width:100%;border:3px solid ${O};border-radius:14px"><div class="row"><a class="btn main" href="${png}" download="과학킹덤_${esc(S.name)}_${name}.png" style="text-decoration:none">💾 사진 저장</a></div>`}catch(e){el.innerHTML='⚠️ 사진을 만들지 못했어요. 다른 브라우저(크롬)에서 다시 해 보세요.'}}
 
 /* 📢 패치 노트 */
-const VERSION='v16';const BUILD='1797244582';
+const VERSION='v16';const BUILD='1797246130';
 (async()=>{try{if(location.protocol!=='https:')return;const t=await fetch(location.pathname+'?nc='+Date.now(),{cache:'no-store'}).then(r=>r.text());const m=t.match(/const BUILD='(\d+)'/);if(m&&m[1]!==BUILD){if(!started){const k='sk-reload-'+m[1];if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,1);location.replace(location.pathname+'?v='+m[1]);return}}const d=document.createElement('div');d.id='newVer';d.innerHTML='🆕 새 버전이 나왔어요! <button class="btn sm main" onclick="save();location.replace(location.pathname+\'?v='+m[1]+'\')">업데이트</button>';document.body.appendChild(d)}}catch(e){}})();
 const PATCH=[
- {v:'v16',t:'🎓 함께 크는 왕국 대업데이트',items:['🏫 <b>반 대항전 주간 리그</b>: 월요일마다 새 시즌, 반별 1인 평균 정답으로 순위·MVP·지난주 우승 반 (온라인 반)','🗺️ <b>과학 탐험 원정대</b>: 아마존 정글 · 사하라 사막 · 남극 기지 · 화산섬! 과학적으로 옳은 선택과 관문 문제로 희귀 보상','👥 <b>친구 마을</b>: 마을 코드로 친구 마을 구경, 하루 1번 선물 코드 보내기','🏗️ <b>마을 꾸미기 2.0</b>: 나무·분수·조각상 등 장식 14종을 원하는 곳에 놓기 + 벚꽃·단풍·사이버·캔디 테마','🎓 <b>과학 아카데미</b>: 4개 학부 20개 영구 능력 (연구점수 사용)','🧬 <b>펫 합성</b>: 다 자란 펫 2마리로 전설의 펫 6종! 유전 법칙(우성·열성)으로 ✨빛나는 펫','📅 <b>출석부 · 시즌 패스</b>: 매일 도장, 7일마다 큰 선물, 한 달 25단계 패스와 한정 아바타','🧠 <b>오늘의 처방</b>: 약한 단원을 분석해 맞춤 문제 10개, 극복 배지','🏆 <b>업적 100개</b> + 💎 희귀 칭호','🚨 <b>재난 대응</b>: 지진·홍수·화산·태풍·산불·폭염! 안전 수칙 문제로 왕국 지키기 + 훈련소','🎵 <b>지역별 배경 음악</b>(하늘·지하·심해·우주·겨울) + 음량 조절','📱 <b>앱으로 설치</b>: 홈 화면 아이콘 · 인터넷 없이도 플레이']},
+ {v:'v16',t:'🎓 함께 크는 왕국 대업데이트',items:['🏫 <b>반 대항전 주간 리그</b>: 월요일마다 새 시즌, 반별 1인 평균 정답으로 순위·MVP·지난주 우승 반 (온라인 반)','🗺️ <b>과학 탐험 원정대</b>: 아마존 정글 · 사하라 사막 · 남극 기지 · 화산섬! 과학적으로 옳은 선택과 관문 문제로 희귀 보상','👥 <b>친구 마을</b>: 마을 코드로 친구 마을 구경, 하루 1번 선물 코드 보내기','🏗️ <b>마을 꾸미기 2.0</b>: 나무·분수·조각상 등 장식 14종을 원하는 곳에 놓기 + 벚꽃·단풍·사이버·캔디 테마','🎓 <b>과학 아카데미</b>: 4개 학부 20개 영구 능력 (연구점수 사용)','🧬 <b>펫 합성</b>: 다 자란 펫 2마리로 전설의 펫 6종! 유전 법칙(우성·열성)으로 ✨빛나는 펫','📅 <b>출석부 · 시즌 패스</b>: 매일 도장, 7일마다 큰 선물, 한 달 25단계 패스와 한정 아바타','🧠 <b>오늘의 처방</b>: 약한 단원을 분석해 맞춤 문제 10개, 극복 배지','🏆 <b>업적 100개</b> + 💎 희귀 칭호','🚨 <b>재난 대응</b>: 지진·홍수·화산·태풍·산불·폭염! 안전 수칙 문제로 왕국 지키기 + 훈련소','🎵 <b>지역별 배경 음악</b>(하늘·지하·심해·우주·겨울) + 음량 조절','📱 <b>앱으로 설치</b>: 홈 화면 아이콘 · 인터넷 없이도 플레이','📚 <b>더보기 창 정리</b>: 매일 · 공부 · 모험 · 내 왕국 · 함께 · 설정 탭으로 분류, 할 일이 있으면 🔴 표시']},
  {v:'v15',t:'❄️ 겨울 축제 대업데이트',items:['🎄 <b>겨울 과학 축제</b> (12~1월): 눈 내리는 마을, ⛄눈사람 만들기, 🎁오늘의 선물, 축제 퀘스트, ❄️눈송이 상점','🐾 <b>과학 펫</b>: 닭·개구리·나비·거북·펭귄·아기 용! 문제를 맞혀 🍎먹이를 주면 한살이 단계대로 자라고 능력이 생겨요','🕹️ <b>미니게임</b>: 원소 기호 짝 맞추기 · 행성 순서 레이스 · 먹이사슬 쌓기 · 과학 OX 스피드','🧑‍🔬 <b>아바타 꾸미기</b>: 모자·안경·옷·손 아이템, 피부·머리색','📜 <b>과학 자격증</b>: 단원별 10문제 시험, 8개 이상이면 🖨️인쇄용 자격증','🧪 <b>새 실험 5개</b>: 화산 폭발 · 달 모양 · 소리 파동 · 정전기 풍선 · 자석 낚시','♿ <b>보기·듣기 설정</b>: 🔊문제 읽어 주기 · 큰 글씨 · 색약 모드','⚡ <b>저사양 모드</b>: 느린 기기를 자동으로 감지해 효과를 줄여요']},
  {v:'v14',t:'🌏 대탐험 대업데이트',items:['⛏️ <b>지하 세계</b> (성 Lv3 · 시추기): 지각 동굴 → 크리스탈 동굴 → 마그마 방 → 맨틀 → 외핵 → 내핵 왕좌까지 8곳','🌊 <b>심해 탐사</b> (성 Lv5 · 잠수정): 산호초 · 켈프 숲 · 고래의 노래 해역 · 해저 열수구 · 해저 도시 · 마리아나 해구 7곳','⏳ <b>타임머신</b>: 선캄브리아 → 고생대 → 중생대 → 신생대로 시간 여행! 문제를 맞히면 🦴화석 발굴 · 화석 도감 20종','🤖 <b>과학 로봇 동료</b>: AI 두뇌 · 배터리 몸통 · 로봇 팔 · 제트 다리를 업그레이드하고, 매일 출동시켜 자원을 모아 와요. 마을을 돌아다녀요!','⚔️ <b>전투 연출</b>: 병사들이 돌격하고 쓰러지는 전투 장면, 데미지 숫자, 연속 공격과 장수 필살기 연출','🌦️ <b>날씨</b>: 맑음·비·뇌우·태풍·눈·황사·안개·무지개가 계절 따라 바뀌고 화면에 보여요. 날씨마다 생산 효과와 과학 설명!','🐉 <b>반 협동 레이드</b> (선생님 모드): 교실 화면에서 반 전체가 문제를 풀어 보스를 물리쳐요. 온라인 반이면 학생들이 맞힌 문제도 데미지!','📊 <b>학습 리포트</b>: 학생은 📈나의 리포트(분야별 정답률·최근 기록·약한 단원), 선생님은 학생별·반 전체 🖨️인쇄용 리포트','📖 <b>과학자 스토리</b>: 갈릴레이 · 뉴턴 · 장영실 · 다윈 · 멘델 · 파스퇴르 · 퀴리 · 에디슨 이야기 8장 — 다 읽으면 그 과학자가 장수 후보로!']},
  {v:'v13',t:'☁️ 천상계',items:['☁️ <b>천상계</b>가 열렸어요! 성 Lv4가 되면 🎈비행선을 띄워 구름 위 신들과 천사들의 땅으로 가요 (📚더보기 › ☁️천상계)','👼 신전 9곳: 큐피드 천사들의 구름 정원 · 이리스의 무지개 다리 · 케레스의 풍요의 정원 · 미네르바의 지혜의 서고 · 아폴로의 태양 신전 · 번개 탑 · 마르스의 전쟁의 전당 · 오로라 성전 · 그리고 신들의 왕 유피테르의 하늘 왕좌!','✨ <b>신의 축복</b>: 신전을 차지할 때마다 생산 보너스를 받아요 (하늘 왕좌는 모든 자원 +8%) — 신전마다 번개·무지개·오로라 같은 하늘의 과학 이야기도 들려줘요','🌈 천상계 도시는 ☁️구름과 🌈무지개 땅으로 되어 있어요','🚀 이제 우주는 천상계 다음 단계예요! 천상계 신전 3곳을 차지하면 로켓을 쏠 수 있어요 (이미 쏜 왕국은 그대로)']},
@@ -5893,10 +5893,10 @@ const ACAD={phy:{n:'물리학부',nodes:[['⚡ 발전기 원리','⚡에너지 +
  earth:{n:'지구과학부',nodes:[['🪨 암석 순환','⛏️광물 +6%'],['🌋 판 구조론','⛏️광물 +6%'],['🌦️ 기상학','⛏️광물 +6%'],['🌌 천문학','⛏️광물 +6%'],['🌙 우주 자원','☄️헬륨3 +0.4/분 · 🏺 가끔']]}};
 const ACOST=[15,30,60,100,160];const AKEY={phy:'energy',chem:'element',bio:'life',earth:'mineral'};
 function acInit(){S.acad=S.acad||{phy:0,chem:0,bio:0,earth:0};return S.acad}
-function openAcademy(){if(typeof examGuard==='function'&&examGuard())return;snd('click');const A=acInit();const tot=FK.reduce((s,f)=>s+A[f],0);
+function openSciAcad(){if(typeof examGuard==='function'&&examGuard())return;snd('click');const A=acInit();const tot=FK.reduce((s,f)=>s+A[f],0);
  openM(`<h2>🎓 과학 아카데미</h2><p style="font-size:14px">🧪연구점수로 학부별 <b>영구 능력</b>을 배워요. 순서대로 배워야 해요! 모든 학부 졸업(20개)하면 <b>🎓 대학자</b> 칭호. 연구점수 <b>${fmt(Math.floor(S.rp||0))}</b> · 배운 능력 <b>${tot}/20</b></p>
  <div class="actree">${FK.map(f=>`<div class="accol"><div class="achd" style="background:${FIELDS[f].c}">${FIELDS[f].ic} ${ACAD[f].n}</div>${ACAD[f].nodes.map((nd,i)=>{const got=A[f]>i,next=A[f]===i;return `<button class="acn ${got?'got':next?'nx':''}" ${next?'':'disabled'} onclick="acLearn('${f}')"><b>${nd[0]}</b><small>${nd[1]}</small>${next?`<em>🧪${ACOST[i]}</em>`:got?'<em>✅</em>':'<em>🔒</em>'}</button>`}).join('<i class="acl"></i>')}</div>`).join('')}</div>`,'acad')}
-function acLearn(f){const A=acInit(),i=A[f];if(i>=5)return;const c=ACOST[i];if((S.rp||0)<c)return toast(`🧪 연구점수가 ${c} 필요해요 (문제를 맞히면 +1)`);S.rp-=c;A[f]++;snd('lv');if(A[f]===5)confetti();toast(`🎓 ${ACAD[f].nodes[i][0]} 배움!`);save();renderTop();openAcademy()}
+function acLearn(f){const A=acInit(),i=A[f];if(i>=5)return;const c=ACOST[i];if((S.rp||0)<c)return toast(`🧪 연구점수가 ${c} 필요해요 (문제를 맞히면 +1)`);S.rp-=c;A[f]++;snd('lv');if(A[f]===5)confetti();toast(`🎓 ${ACAD[f].nodes[i][0]} 배움!`);save();renderTop();openSciAcad()}
 const _rt16b=rates;rates=function(){const r=_rt16b();if(!S)return r;const A=acInit();FK.forEach(f=>{const k=AKEY[f],n=Math.min(4,A[f]);if(n&&r[k]>0)r[k]*=1+.06*n});if(A.chem>=5)r.crystal=(r.crystal||0)+.6;if(A.earth>=5)r.he3=(r.he3||0)+.4;
  const D=S.deco;if(D&&D.list.length&&r.gold>0)r.gold*=1+.01*Math.min(30,D.list.length);
  const p=typeof actPet==='function'&&actPet();if(p){const PD=PETS[p.sp],v=petPow();if(PD.ab==='all'){const m=1+v*(p.shiny?2:1)*1.5;Object.keys(r).forEach(k=>{if(r[k]>0)r[k]*=m})}else if(p.shiny){if(PD.ab==='crystal')r.crystal=(r.crystal||0)+v*20;else if(PD.ab!=='army'&&r[PD.ab]>0)r[PD.ab]*=1+v*2.5}}return r};
@@ -5952,7 +5952,7 @@ function passClaim(t){const P=passInit();if(P.got.includes(t)||Math.floor(P.xp/P
 
 const _rm16b=renderMap;renderMap=function(n){_rm16b(n);decRender()};
 const _oh16b=openHub;openHub=function(){_oh16b();const hub=$('#mbox .hub');if(!hub||!S)return;const b=(ic,n,d,f)=>`<button class="hubb new9" onclick="${f}"><span>${ic}</span><b>${n}</b><small>${d}</small></button>`;const A=attInit(),stamped=A.days.includes(new Date().getDate());
- hub.insertAdjacentHTML('afterbegin',b('📅','출석 · 시즌 패스',stamped?`⭐ ${passInit().xp}`:'🖍️ 오늘 도장 찍기!','openPass()')+b('🎓','과학 아카데미',`${FK.reduce((s,f)=>s+acInit()[f],0)}/20`,'openAcademy()')+b('🏗️','마을 꾸미기',`장식 ${decInit().list.length}개`,'openDeco()'))};
+ hub.insertAdjacentHTML('afterbegin',b('📅','출석 · 시즌 패스',stamped?`⭐ ${passInit().xp}`:'🖍️ 오늘 도장 찍기!','openPass()')+b('🎓','과학 아카데미',`${FK.reduce((s,f)=>s+acInit()[f],0)}/20`,'openSciAcad()')+b('🏗️','마을 꾸미기',`장식 ${decInit().list.length}개`,'openDeco()'))};
 (()=>{const st=document.createElement('style');st.textContent=`
 #decoL{position:absolute;inset:0;pointer-events:none;z-index:4}#decoL .dcx{position:absolute;transform:translate(-50%,-70%);font-size:calc(var(--c)*.62);filter:drop-shadow(0 3px 0 rgba(0,0,0,.25));pointer-events:none}
 body.decoEdit #decoL{pointer-events:auto;cursor:crosshair;background:rgba(255,255,255,.12);outline:3px dashed #ffb020;border-radius:inherit}body.decoEdit #decoL .dcx{pointer-events:auto;cursor:pointer}
@@ -6065,6 +6065,51 @@ const _oh16c=openHub;openHub=function(){_oh16c();const hub=$('#mbox .hub');if(!h
 .disalert{text-align:center;background:repeating-linear-gradient(-45deg,#ffe066 0 14px,#fff6c4 14px 28px);border:3px solid var(--o);border-radius:16px;padding:12px}.disic{font-size:80px;animation:shake .4s infinite}@keyframes shake{25%{transform:translate(-4px,2px) rotate(-4deg)}75%{transform:translate(4px,-2px) rotate(4deg)}}
 .volr{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:14px}.volr input[type=range]{flex:1}`;document.head.appendChild(st)})();
 ['disGo','disEnd','pwaGo'].forEach(n=>{try{Object.defineProperty(window,n,{writable:false})}catch(e){}});
+
+/* ===================== v16-4: 📚 더보기 창 정리 (탭 분류) ===================== */
+const HUBCAT=[
+ ['day','⭐','매일',['openPass','showDaily','openDQ','openRx','openFest']],
+ ['study','📚','공부',['openLab','openCert','openWrong','openDex','openCards','openStory','openMyReport','openReport','openTech']],
+ ['adv','🗺️','모험',['openArcade','openExpedition','openTime','openDrill','openRealm','openSkyGate','openSpace','openBarrier']],
+ ['king','🏰','내 왕국',['openPets','openAvatar','openDeco','openRobot','openSciAcad','openAcademy','openXShop','openAch','openAssembly','openCulture','openMarket','openPhoto']],
+ ['with','👥','함께',['openLeague','openFriends','openTeacher']],
+ ['etc','⚙️','설정',['openSettings','openA11y','openInstall','showPatch','openHelp','openCoupon']]];
+let hubTab='day';
+const hubFn=el=>((el.getAttribute('onclick')||'').match(/^\s*([a-zA-Z0-9_]+)/)||[])[1]||'';
+const hubCatOf=fn=>(HUBCAT.find(c=>c[3].includes(fn))||HUBCAT[5])[0];
+/* 할 일이 있는 버튼에 빨간 점 */
+function hubDot(fn){try{const d=new Date().getDate();
+ if(fn==='openPass')return !attInit().days.includes(d)||Math.floor(passInit().xp/PXPT)>passInit().got.length;
+ if(fn==='openRx')return !rxInit().today;
+ if(fn==='openFest')return festOn()&&fesInit().gift!==dayKey();
+ if(fn==='openExpedition')return expInit().left>0;
+ if(fn==='openPets')return petInit().food>=5&&petInit().list.some(p=>petStage(p)<3);
+ if(fn==='openSciAcad')return FK.some(f=>acInit()[f]<5&&(S.rp||0)>=ACOST[acInit()[f]]);
+ if(fn==='openTech')return typeof canResearch==='function'&&canResearch();
+ if(fn==='openRobot')return S.robot&&S.robot.day!==dayKey();
+ }catch(e){}return false}
+const _oh16d=openHub;openHub=function(){_oh16d();if(mOpen!=='hub')return;const hub=$('#mbox .hub');if(!hub)return;
+ const seen=new Set(),groups={};HUBCAT.forEach(c=>groups[c[0]]=[]);
+ [...hub.querySelectorAll('.hubb')].forEach(el=>{const fn=hubFn(el);const key=(el.getAttribute('onclick')||'');if(seen.has(key))return;seen.add(key);el.classList.remove('new9');if(hubDot(fn))el.classList.add('hdot');groups[hubCatOf(fn)].push(el)});
+ const dots=c=>groups[c].some(el=>el.classList.contains('hdot'));
+ const wrap=document.createElement('div');wrap.className='hub2';
+ wrap.innerHTML=`<div class="htabs">${HUBCAT.map(([k,ic,n])=>`<button class="htab ${k===hubTab?'on':''} ${dots(k)?'dot':''}" data-k="${k}"><span>${ic}</span>${n}<em>${groups[k].length}</em></button>`).join('')}</div>`;
+ HUBCAT.forEach(([k])=>{const g=document.createElement('div');g.className='hgrid';g.dataset.k=k;g.style.display=k===hubTab?'':'none';groups[k].forEach(el=>g.appendChild(el));wrap.appendChild(g)});
+ wrap.querySelectorAll('.htab').forEach(b=>b.onclick=()=>{hubTab=b.dataset.k;snd('click');wrap.querySelectorAll('.htab').forEach(x=>x.classList.toggle('on',x===b));wrap.querySelectorAll('.hgrid').forEach(g=>g.style.display=g.dataset.k===hubTab?'':'none')});
+ hub.replaceWith(wrap)};
+(()=>{const st=document.createElement('style');st.textContent=`
+#mbox:has(.hub2){max-width:760px}
+.hub2 .htabs{display:flex;gap:5px;flex-wrap:wrap;margin:2px 0 10px;position:sticky;top:-2px;z-index:2;background:inherit;padding-bottom:4px}
+.htab{flex:1;min-width:92px;border:2.5px solid var(--o);border-radius:14px;background:#fff;font:15px Jua;padding:6px 4px;cursor:pointer;box-shadow:0 3px 0 var(--o);display:flex;align-items:center;justify-content:center;gap:4px;position:relative;color:#3a2a4a}
+.htab span{font-size:18px}.htab em{font-style:normal;font-size:11px;background:#efe6fa;border-radius:8px;padding:0 5px;color:#7a6a8a}
+.htab.on{background:linear-gradient(180deg,#ffe58a,#ffc94d);transform:translateY(2px);box-shadow:0 1px 0 var(--o)}
+.htab.dot::after,.hgrid .hubb.hdot::after{content:'';position:absolute;top:-4px;right:-4px;width:13px;height:13px;border-radius:50%;background:#ff4d6d;border:2px solid #fff}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px;animation:hfade .18s ease}
+@keyframes hfade{from{opacity:0;transform:translateY(4px)}}
+.hgrid .hubb{position:relative;padding:9px 6px 8px;border-radius:16px;min-height:92px;justify-content:center;background:#fff}
+.hgrid .hubb span{font-size:28px;line-height:1.1}.hgrid .hubb b{font-size:16px;text-align:center;line-height:1.15}.hgrid .hubb small{font-size:11px;text-align:center;line-height:1.2;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.hgrid .hubb:hover{transform:translateY(-2px)}
+@media(max-width:560px){.htab{min-width:0;flex:1 1 30%;font-size:13px}.htab em{display:none}.hgrid{grid-template-columns:repeat(3,1fr);gap:6px}.hgrid .hubb{min-height:80px}.hgrid .hubb span{font-size:24px}.hgrid .hubb b{font-size:13px}.hgrid .hubb small{display:none}}`;document.head.appendChild(st)})();
 
 addEventListener('beforeunload',save);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)save()});
